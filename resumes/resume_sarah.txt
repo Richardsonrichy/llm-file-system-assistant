@@ -1,0 +1,10 @@
+Sarah Khan
+Frontend Developer
+
+Skills: HTML, CSS, JavaScript, React, TypeScript
+Experience: 3 years
+
+Built responsive web applications and user interfaces.
+Worked closely with backend teams for API integration.
+
+Email: sarah.khan@example.com

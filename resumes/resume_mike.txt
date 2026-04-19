@@ -1,0 +1,10 @@
+Mike Lee
+DevOps Engineer
+
+Skills: AWS, Docker, Kubernetes, Jenkins, Linux
+Experience: 4 years
+
+Experienced in CI/CD pipeline automation and cloud infrastructure.
+Managed deployments and containerized applications.
+
+Email: mike.lee@example.com

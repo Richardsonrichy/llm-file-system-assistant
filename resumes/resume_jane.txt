@@ -1,0 +1,10 @@
+Jane Smith
+Data Analyst
+
+Skills: Python, SQL, Excel, Power BI
+Experience: 2 years
+
+Worked on data visualization dashboards and business reporting.
+Handled large datasets and performed data cleaning and analysis.
+
+Email: jane.smith@example.com

@@ -1,0 +1,10 @@
+Raj Kumar
+Full Stack Developer
+
+Skills: Python, JavaScript, Node.js, React, MongoDB
+Experience: 5 years
+
+Developed full stack web applications and REST APIs.
+Handled both frontend and backend development.
+
+Email: raj.kumar@example.com

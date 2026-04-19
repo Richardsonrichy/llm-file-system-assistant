@@ -1,0 +1,10 @@
+John Doe
+Software Engineer
+
+Skills: Python, SQL, AWS, Docker
+Experience: 3 years
+
+Worked on backend development and REST APIs.
+Deployed applications on AWS and handled cloud infrastructure.
+
+Email: john.doe@example.com
